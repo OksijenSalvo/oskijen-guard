@@ -1,0 +1,21 @@
+{
+  "name": "mtts-guard",
+  "version": "1.0.0",
+  "description": "Discord bot with çekiliş command",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.0",
+    "@snazzah/davey": "^0.1.7",
+    "discord.js": "^14.23.2",
+    "dotenv": "^16.6.1",
+    "mongoose": "^8.19.1",
+    "opusscript": "^0.1.1",
+    "youtube-sr": "^4.3.12"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
